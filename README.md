@@ -25,14 +25,14 @@ I enjoy combining creativity with technology to transform ideas into functional 
 
 *Project descriptions and technologies will be updated as development progresses.*
 
-### 🌷 A Little About Me
+### 🌸 A Little About Me
 
 - Passionate about digital design and front-end development.
 - Love combining creativity and functionality.
 - Always learning, building, and improving.
 - Interested in creating meaningful digital experiences.
 
-### 🤝 Let's Connect
+### 🫱🏾‍🫲🏿 Let's Connect
 
 - **Portfolio:** [Kenni by Design](www.kennibydesign.com)
 - **LinkedIn:** [Connect with me](www.linkedin.com/in/kenni-c-09179798)
